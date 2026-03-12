@@ -1,0 +1,21 @@
+{
+  "name": "listening-heart-watcher",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "viem": "^2.47.2",
+    "x402-express": "^1.1.0"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
